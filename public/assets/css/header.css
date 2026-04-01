@@ -1,0 +1,62 @@
+.logo-header {
+    padding: 10px 0;
+}
+
+.containerHeader {
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    max-height: 50px;
+}
+
+.logo-nome {
+    font-size: 14px;
+    text-align: center;
+}
+
+.social-links-header {
+    display: flex;
+    gap: 8px;
+}
+
+.social-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.facebook { color: #3b5998; }
+.twitter { color: #000; }
+.instagram { color: #e1306c; }
+.linkedin { color: #0a66c2; }
+.youtube { color: #ff0000; }
+
+.social-icon:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 768px) {
+    .logo-nome {
+        font-size: 12px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .containerHeader {
+        justify-content: center !important;
+    }
+
+    .social-links-header {
+        justify-content: center;
+        width: 100%;
+    }
+}

@@ -1,0 +1,192 @@
+h5 {
+    color: var(--bs-white) !important;
+}
+
+.site-footer {
+    flex-shrink: 0;
+    margin-top: auto;
+    background: linear-gradient(to bottom, var(--cor-ternaria) 0%, var(--cor-primaria) 50%) !important;
+    color: var(--bs-white);
+    padding-top: 3rem;
+    position: relative;
+    z-index: 1;
+    padding-bottom: 1rem !important;
+}
+
+.site-footer a {
+    transition: all 0.3s;
+}
+
+.site-footer > .container a:hover {
+    color: var(--bs-warning) !important;
+    padding-left: 5px;
+}
+
+.list-unstyled {
+    padding-left: 0;
+}
+
+.list_a {
+    color: var(--bs-white);
+    text-decoration: none;
+}
+
+.social_a {
+    color: var(--bs-white);
+}
+
+.social-links a:hover {
+    transform: translateY(-3px);
+}
+
+/* CONTACT INFO */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.contact-info .contact-item {
+    display: block;
+    align-items: center;
+}
+
+.contact-info .email span:hover {
+    cursor: pointer;
+    color: var(--cor-secundaria);
+    transition: color 0.3s;
+}
+
+.contact-info .address {
+    margin-top: 0.5rem;
+}
+
+.contact-info .address-line {
+    display: block;
+    margin-bottom: var(--quarter-rem);
+}
+
+.operating-hours {
+    text-align: left;
+    width: 100%;
+}
+
+.operating-hours div span:first-child {
+    margin-right: 1rem;
+}
+
+/* WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    width: var(--whatsSize);
+    height: var(--whatsSize);
+    background-color: var(--cor-whats);
+    color: var(--bs-white) !important;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--whats-shadow);
+    transition: var(--whatstrans);
+    animation: var(--whatspulse);
+    z-index: 1000;
+}
+
+.whatsapp-float i {
+    font-size: 2rem;
+}
+
+section.developed {
+    background-color: var(--cor-primaria);
+    color: var(--bs-white);
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+    position: relative; /* obrigatório para o ::before funcionar */
+}
+
+section.developed::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    /* Corrige o posicionamento para centralizar corretamente (alinhamento pelo centro) */
+    transform: translateX(-50%);
+    width: 50%; /* 50% da largura da section) */
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.2); /* branco com 20% de opacidade */
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* RESPONSIVIDADE */
+/* ALINHAMENTO DESKTOP */
+@media (min-width: 768px) {
+    .contact-info {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .contact-info .contact-item {
+        justify-content: flex-start;
+        width: 100%;
+    }
+
+    /* Alinhamento especial para o endereço */
+    .contact-info .address {
+        position: relative;
+    }
+
+    .contact-info .address::before {
+        content: "";
+        position: absolute;
+        left: -1.75rem;
+        top: 0;
+        height: 100%;
+        width: 2px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .site-footer {
+        text-align: center;
+    }
+
+    .contact-info {
+        align-items: center !important;
+        text-align: center;
+    }
+
+    .contact-info .contact-item {
+        justify-content: center;
+    }
+
+    .operating-hours {
+        margin-top: 1.5rem;
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .whatsapp-float {
+        width: 3rem;
+        height: 3rem;
+    }
+
+    .whatsapp-float i {
+        font-size: 1.7rem;
+    }
+}

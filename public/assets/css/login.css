@@ -1,0 +1,36 @@
+     body {
+         background: #f5f5f5;
+     }
+
+     .login-container {
+         height: 100vh;
+     }
+
+     .login-card {
+         border: none;
+         border-radius: 10px;
+         box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+     }
+
+     .login-header {
+         background: #b71c1c;
+         color: white;
+         padding: 20px;
+         border-radius: 10px 10px 0 0;
+         text-align: center;
+     }
+
+     .btn-login {
+         background: #b71c1c;
+         color: white;
+     }
+
+     .btn-login:hover {
+         background: #8e0000;
+         color: white;
+     }
+
+     .form-control:focus {
+         border-color: #b71c1c;
+         box-shadow: none;
+     }

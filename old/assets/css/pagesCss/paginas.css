@@ -1,0 +1,20 @@
+.page-content {
+    margin-top: 5rem;
+}
+
+iframe[src*="youtube.com"],
+iframe[src*="youtu.be"] {
+    max-width: 100%;
+    width: 560px;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    display: block;
+    margin: auto;
+}
+
+/* Para dispositivos móveis */
+@media (max-width: 768px) {
+    .page-content .container table {
+        width: 100% !important;
+    }
+}

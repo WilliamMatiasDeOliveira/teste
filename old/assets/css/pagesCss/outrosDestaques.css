@@ -1,0 +1,122 @@
+.outros-destaques {
+  position: relative;
+  padding: 2rem 0;
+  margin: 2rem 0;
+  background: var(--bs-gray-dark);
+}
+
+/* Linha com sombra na parte superior */
+.outros-destaques::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--outrosLine);
+  box-shadow: var(--outrosShadowTop);
+}
+
+/* Linha com sombra na parte inferior */
+.outros-destaques::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--outrosLine);
+  box-shadow: var(--outrosShadowBottom);
+}
+
+.outros-destaques .row {
+  margin: 0 -5px !important;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Centraliza os cards quando quebram */
+}
+.outros-destaques a {
+  text-decoration: none;
+}
+
+/* Estrutura dos Cards */
+.cardOutros {
+  text-align: center; /* Centraliza tudo */
+  padding: 2.5rem 1rem; /* Espaçamento interno */
+  border-radius: var(--double-radius);
+  margin: 10px; /* Espaçamento interno */
+  background-color: var(--bs-white);
+  transition: var(--hover-animation) !important; /* Suaviza a transição */
+  transform-origin: center; /* Faz o zoom centralizado */
+  min-width: 16rem;
+  border: none;
+}
+
+.cardOutros:hover {
+  transform: translateY(-5px);
+  border-radius: var(--double-radius);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4); /* Sombra externa */
+  z-index: 10; /* Garante que fique acima de outros elementos */
+  transform: scale(1.2);
+  position: relative; /* Necessário para o z-index funcionar */
+}
+
+.outros-destaques-titulo {
+  display: block;
+  transition: inherit;
+  color: var(--cor-secundaria);
+  font-weight: 900;
+  margin-bottom: 1rem;
+  font-weight: 900;
+  white-space: nowrap; /* Evita quebra de linha */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+/* Garantir que o ícone herde a transição */
+.outros-destaques-icon {
+  display: inline-block; /* Necessário para transform */
+}
+
+.outros-destaques-icon i {
+  color: var(--cor-secundaria);
+  font-size: 5rem;
+}
+
+.cardOutros:hover .outros-destaques-titulo {
+  transform: scale(1.3); /* Aumenta 30% */
+  transition: var(--hover-animation);
+}
+
+.cardOutros:hover .outros-destaques-icon {
+  transform: scale(1.1);
+  transition: var(--hover-animation);
+}
+
+.cardOutros:hover .outros-destaques-icon i,
+.cardOutros:hover .outros-destaques-titulo {
+  color: var(--bs-warning);
+}
+
+@media (max-width: 472px) {
+  .destaquesComp {
+    flex-wrap: wrap !important; /* Permite quebra de linha */
+    gap: 10px !important; /* Reduz o espaçamento */
+    justify-content: space-between !important; /* Distribui espaço igualmente */
+    padding: 0 5px !important; /* Adiciona pequeno padding nas laterais */
+    margin: 0 auto;
+  }
+  
+  .destaquesComp .cardOutros {
+    width: calc(50% - 5px) !important; /* 2 cards por linha com espaçamento */
+    min-width: unset !important; /* Remove a largura mínima fixa */
+    margin: 0 0 1rem 0 !important; /* Ajusta margens */
+    min-height: 5rem !important; /* Reduz um pouco a altura */
+    padding: 10px !important; /* Ajusta o padding interno */
+  }
+  
+  .cardOutros:hover {
+    transform: scale(1.05) !important; /* Reduz o efeito hover em mobile */
+  }
+}

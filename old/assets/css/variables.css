@@ -1,0 +1,88 @@
+:root {
+    /*MARGIN E PADDING  */
+    --margin: 0;
+    --padding: 0;
+    --padding-dropdown-height: 10px;
+    --padding-dropdown-width: calc(var(--padding-dropdown-height) * 2);
+    --padding-destaque: 4px 12px;
+    --padding-noticias: 3px 8px;
+    --padding-captcha: 5px 10px;
+    --padding-owl-dots: 15px;
+
+    /* RADIUS */
+    --border-radius: 4px;
+    --half-radius: calc(var(--border-radius) / 2);
+    --double-radius: calc(var(--border-radius) * 2);
+
+    /* VARIAVEIS DE TAMANHO */
+    --base-font-size: 16px;
+    --card-img-height: 300px;
+
+    /* WhatsIcon */
+    --whatsSize: 3.5rem;
+    --whatspulse: pulse 2s infinite;
+    --whatstrans: all 0.3s;
+
+    /* Sombras e hover */
+    --outrosLine: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.3), transparent);
+    --outrosShadowTop: 0 -2px 5px rgba(0, 0, 0, 0.8);
+    --outrosShadowBottom: 0 2px 5px rgba(0, 0, 0, 0.8);
+    --whats-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    --hover-animation: all 0.3s ease;
+
+    /* VARIAVEIS DE COR */
+    --cor-primaria: #af1f24;
+    --cor-secundaria: #1f1e1e;
+    --cor-ternaria: #7e1619;
+    --cor-background: #f6f6f8;
+    --cor-background-yellow: #fdf9ec;
+    --cor-letra: #ffffff;
+    --cor-letra-news: #212529;
+    --cor-telefone: #ffffff;
+    --cor-data: #5a6368;
+    --cor-categoria: #af1f24;
+    --cor-insta: #ff2174;
+    --cor-whats: #25d366;
+    --cor-pagination: #ffffff;
+    --cor-captcha: #acb7c0;
+    --cor-readOnly: #acb7c0aa;
+    --cor-cinza: #5a6368;
+
+    --facebook-blue: #395498;
+
+    --cor-botao: #3a3a3a;
+    --cor-botao-hover: #606060;
+
+    --cor-unavailable: #7e7b7b;
+    --cor-unavailable-day: #2b2a2a;
+
+    --fc-today-bg-color: rgba(255, 220, 40, 0.65);
+
+    --counter-danger: #af1f24;
+    --counter-warning: #e48f17;
+    --counter-normal: #48a062;
+
+    --bs-blue: #00AFEF;
+    --bs-blue-dark: #0088ba;
+    --bs-indigo: #6610f2;
+    --bs-purple: #6f42c1;
+    --bs-pink: #ffebee;
+    --bs-red: #af1f24;
+    --bs-orange: #fd7e14;
+    --bs-yellow: #ffc107;
+    --bs-green: #198754;
+    --bs-teal: #20c997;
+    --bs-cyan: #0dcaf0;
+    --bs-white: #fff;
+    --bs-gray: #6c757d;
+    --bs-gray-dark: #4B4B4D;
+    --bs-primary: #0d6efd;
+    --bs-secondary: #6c757d;
+    --bs-success: #198754;
+    --bs-info: #0dcaf0;
+    --bs-warning: #fbc213;
+    --bs-danger: #af1f24 !important;
+    --bs-danger-dark: #560003 !important;
+    --bs-light: #f8f9fa;
+    --bs-dark: #212529;
+}

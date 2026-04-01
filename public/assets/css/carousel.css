@@ -1,0 +1,16 @@
+.carousel-item {
+    height: 500px;
+}
+
+.carousel-item img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    border-radius: 15px;
+    color: #fff;
+    text-shadow: 2px 2px 5px #000;
+}

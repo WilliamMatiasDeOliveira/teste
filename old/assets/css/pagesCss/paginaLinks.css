@@ -1,0 +1,51 @@
+main.paginasContent .page-content a[href] {
+  display: inline-flex; /* Melhor alinhamento vertical */
+  padding: 10px 20px;
+  background-color: var(--cor-botao);
+  color: white !important;
+  text-decoration: none !important;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  margin: 2px !important; /* Pequena margem para evitar sobreposição */
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px; /* Altura consistente */
+}
+
+/* Efeitos de interação */
+main.paginasContent .page-content a[href]:hover {
+  background-color: var(--cor-botao-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+main.paginasContent .page-content a[href]:active {
+  transform: translateY(0);
+}
+
+/* Containers inteligentes (funciona para qualquer estrutura) */
+main.paginasContent .page-content p,
+main.paginasContent .page-content ul,
+main.paginasContent .page-content div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Correção para listas */
+main.paginasContent .page-content ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  main.paginasContent .page-content a[href] {
+    width: 100%;
+    padding: 12px;
+  }
+}

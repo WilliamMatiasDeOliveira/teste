@@ -1,0 +1,164 @@
+.card {
+    transition: 0.3s;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    transition: transform 0.5s ease;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+
+
+/* Título */
+.titulo-noticias h2 {
+    color: #00afef;
+    font-weight: bold;
+}
+
+.titulo-noticias .linha {
+    width: 80px;
+    height: 3px;
+    background-color: #00afef;
+    margin-top: 5px;
+}
+
+/* Card */
+.card-noticia {
+    position: relative;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card-noticia:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Imagem */
+.card-noticia img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Conteúdo */
+.card-noticia .conteudo {
+    padding: 15px;
+}
+
+.card-noticia h5 {
+    color: #c62828;
+    font-weight: bold;
+}
+
+.card-noticia p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Badge */
+.badge-noticia {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #c62828;
+    color: #fff;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Data lateral */
+.data-noticia {
+    position: absolute;
+    top: 10px;
+    right: 0;
+    background: #6c757d;
+    color: #fff;
+    padding: 10px 5px;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    font-size: 12px;
+}
+
+/* Botão */
+.btn-ver-mais {
+    background: #212121;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-ver-mais:hover {
+    background: #c62828;
+}
+
+/* home */
+
+/* SERVIÇOS */
+.servicos {
+    background-color: #4b4b4d;
+}
+
+.card-servico {
+    background: #e9e9e9;
+    padding: 30px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card-servico i {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.card-servico p {
+    margin: 0;
+    font-weight: 600;
+}
+
+.card-servico:hover {
+    transform: translateY(-5px);
+    background: #fff;
+}
+
+/* INFORMATIVOS */
+.card-informativo {
+    background: #eee;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card-informativo img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-informativo p {
+    padding: 10px;
+    color: #c62828;
+    font-weight: 500;
+}
+
+.card-informativo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}

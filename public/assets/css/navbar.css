@@ -1,0 +1,34 @@
+
+
+.navbar-custom {
+    background-color: #af1f24;
+}
+
+/* Cor links */
+.navbar-custom .nav-link {
+    color: #fff;
+    font-weight: 500;
+    padding: 15px 18px;
+}
+
+.navbar-custom .nav-link:hover {
+    color: #ffc107;
+}
+
+/* Dropdown hover */
+.navbar .dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+}
+
+/* Dropdown estilo */
+.dropdown-menu {
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.dropdown-item:hover {
+    background-color: #af1f24;
+    color: #fff;
+}

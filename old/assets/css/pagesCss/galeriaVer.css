@@ -1,0 +1,118 @@
+@import url("galeria.css");
+
+.galeria-header {
+    margin-bottom: 4rem;
+}
+
+li.breadcrumb-item a,
+li.breadcrumb-item.active,
+.breadcrumb-item::before {
+    color: var(--cor-primaria) !important;
+}
+
+.card {
+    overflow: hidden; /* Isso evita que a imagem ultrapasse os limites do card */
+}
+
+.gallery-link {
+    flex-grow: 1; /* Faz o link crescer para preencher o espaço disponível */
+}
+
+/* Garante que o object-fit funcione corretamente */
+.card-img-top {
+    object-fit: cover;
+    min-height: 100%;
+}
+
+.modal-dialog {
+    min-width: 100vw !important;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.modal-content {
+    /* background-color: transparent; */
+    background-color: rgba(0, 0, 0, 0.85) !important;
+    border: none;
+}
+
+.modal-body {
+    padding: 0px;
+}
+
+.modal-img {
+    max-height: 90vh;
+    margin: 1rem auto !important;
+}
+
+#thumb-left,
+#thumb-right {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.thumb-wrapper {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    transform-origin: center center;
+}
+
+.thumb-wrapper img {
+    border-radius: 6px;
+    display: block;
+}
+
+.thumb-wrapper:hover {
+    transform: scale(1.1) !important;
+    opacity: 1 !important;
+    z-index: 1;
+}
+
+/* Estilo para o botão de fechar */
+#fotoModal .btn-close {
+    filter: invert(1) brightness(100%);
+    opacity: 0.8;
+    transition: opacity 0.2s ease;
+    background-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+#fotoModal .btn-close:hover {
+    opacity: 1;
+}
+
+/* Ajuste para mobile */
+@media (max-width: 768px) {
+    #fotoModal .btn-close {
+        background-size: 1.2rem;
+        padding: 0.4rem;
+        right: 10px !important;
+        top: 30px !important;
+    }
+}
+
+/* Ajuste para telas verticais */
+@media (max-aspect-ratio: 1/1) {
+    #thumb-left,
+    #thumb-right {
+        gap: 0.3rem !important;
+    }
+
+    .thumb-wrapper img {
+        width: 60px !important;
+        height: 60px !important;
+    }
+}
+
+/* Esconder miniaturas em telas pequenas */
+@media (max-width: 768px) {
+    #thumb-left,
+    #thumb-right {
+        display: none !important;
+    }
+
+    .modal-content {
+        background-color: transparent !important;
+        border: none;
+    }
+}

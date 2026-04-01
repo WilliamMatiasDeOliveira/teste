@@ -1,0 +1,9 @@
+{
+    "name": "site2/front_sintricom",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {}
+}

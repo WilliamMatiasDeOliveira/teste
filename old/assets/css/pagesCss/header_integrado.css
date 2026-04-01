@@ -1,0 +1,179 @@
+.top-header {
+    background: linear-gradient(var(--cor-primaria) 0%, var(--cor-secundaria) 100%);
+    padding: var(--quarter-rem) 0;
+    position: relative;
+}
+
+.top-header .container > .d-flex {
+    flex-wrap: wrap;
+}
+
+/* Logo */
+.logo {
+    height: 4rem;
+    filter: drop-shadow(5px 5px 3px rgba(0, 0, 0, 0.8));
+    position: relative;
+    flex: 0 0 auto;
+    margin: 0.5rem auto;
+}
+
+.logo-shadow {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background-color: rgba(0, 0, 0, 0.3);
+    filter: blur(4px);
+    width: calc(100% - 16px);
+    height: calc(100% - 16px);
+    z-index: -1;
+}
+
+/* Top Links */
+.top-links {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: left;
+}
+
+.top-links a {
+    text-decoration: none;
+    color: var(--bs-white);
+    font-weight: 500;
+    transition: color 0.3s, background-color 0.3s;
+    white-space: nowrap;
+    margin-right: 1rem;
+    border-radius: 4px;
+    padding: 5px 10px;
+}
+
+.top-links a:hover {
+    background-color: var(--cor-secundaria);
+    color: var(--bs-white);
+}
+
+/* Navbar */
+.navbar {
+    flex: 1 1 auto;
+}
+
+.navbar-nav {
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+/* Remove a seta dos dropdowns */
+.navbar-nav .nav-link::after {
+    display: none !important;
+}
+
+/* Nav links neutros, só color no hover */
+.navbar-nav .nav-link {
+    font-weight: 500;
+    color: var(--bs-white) !important;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s;
+    border-radius: 4px;
+    background-color: transparent; /* sem fundo no estilo antigo */
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+    background-color: var(--cor-secundaria);
+    color: var(--bs-white) !important;
+}
+
+/* Dropdown menus com fundo secundário */
+.dropdown-menu {
+    background-color: var(--cor-secundaria);
+    border: none;
+}
+
+.dropdown-menu .dropdown-item {
+    color: var(--bs-white);
+    transition: background-color 0.3s;
+}
+
+.dropdown-menu .dropdown-item:hover,
+.dropdown-menu .dropdown-item:focus {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Toggler Mobile */
+.navbar-toggler {
+    background-color: var(--cor-primaria) !important;
+    border: none;
+    padding: 0.5rem;
+}
+
+.navbar-toggler span{
+  font-size: 1.5rem;
+}
+
+
+/* Telefone */
+.phone {
+    flex: 0 0 auto;
+    color: var(--bs-white);
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.bi-telephone-fill {
+    color: var(--cor-telefone);
+    transition: transform 0.3s;
+}
+
+/* Mobile: mostra top-links e telefone */
+@media (max-width: 991px) {
+    .mobile-items {
+        display: block;
+        margin-top: 15px;
+        margin-bottom: 15px;
+        padding: 0 15px; /* Ajuste lateral para alinhar com os links */
+    }
+
+    .mobile-items .phone {
+        display: flex;
+        align-items: center;
+        color: var(--bs-white);
+        margin-bottom: 8px;
+        font-size: 1rem;
+    }
+
+    .mobile-items .phone i {
+        color: var(--cor-telefone);
+        margin-right: 8px;
+    }
+
+    .mobile-items .top-links {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .mobile-items .top-links a {
+        display: block;
+        color: var(--bs-white);
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.3s;
+        padding: 5px 0;
+    }
+
+    .mobile-items .top-links a:hover {
+        color: var(--cor-secundaria);
+    }
+}
+
+/* Habilita dropdown no hover (desktop) */
+@media (min-width: 992px) {
+    .navbar-nav .dropdown:hover > .dropdown-menu {
+        display: block;
+        margin-top: 0;
+    }
+
+    .navbar-nav .dropdown > .dropdown-toggle::after {
+        display: none !important;
+    }
+}
