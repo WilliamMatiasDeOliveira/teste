@@ -2,21 +2,30 @@
 
 declare(strict_types=1);
 
-namespace App\Controllers;
+namespace App\Controllers\Admin;
 
 use App\Controllers\Controller;
-use App\Models\Slide;
+use App\Models\AdminSlide;
 
 class AdminSlideController extends Controller
 {
+    public function showView()
+    {
+        $this->createLayoutAdmin('admin/slides/showView', "Gerenciar Slides");
+    }
+
     public function index()
     {
-        $slide = new Slide();
+        $slide = new AdminSlide();
         $slides = $slide->all();
 
-        $this->createLayout('admin/slides/index', 'Slides', [
-            'slides' => $slides
-        ]);
+        $_SESSION['slides'] = $slides;
+
+        $this->createLayoutAdmin('admin/slides/index', "Lista de Imagens");
+    }
+
+    public function create(){
+        $this->createLayoutAdmin('admin/slides/create', "Cadastrar Slide");
     }
 
     public function store()
@@ -30,7 +39,7 @@ class AdminSlideController extends Controller
 
         move_uploaded_file($tmp, "public/uploads/" . $imagem);
 
-        $slide = new Slide();
+        $slide = new AdminSlide();
         $slide->create($titulo, $descricao, $imagem);
 
         header("Location: /admin/slides");
@@ -39,7 +48,7 @@ class AdminSlideController extends Controller
 
     public function delete($id)
     {
-        $slide = new Slide();
+        $slide = new AdminSlide();
         $slide->delete((int)$id);
 
         header("Location: /admin/slides");

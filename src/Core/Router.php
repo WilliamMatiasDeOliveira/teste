@@ -3,6 +3,7 @@
 namespace App\Core;
 
 use App\Controllers\Admin\AdminController;
+use App\Controllers\Admin\AdminSlideController;
 use App\Controllers\Home\HomeController;
 use App\Controllers\Login\LoginController;
 use Home;
@@ -23,7 +24,21 @@ class Router
                 "/sc-cont" => [AdminController::class, "login"],
                 "/admin/dashboard" => [AdminController::class, "dashboard"],
                 "/admin/logout" => [AdminController::class, "logout"],
-              
+
+                "/admin/home/config" => [AdminSlideController::class, "showView"],
+                "/admin/home/slides/index" => [AdminSlideController::class, "index"],
+                "/admin/home/slides/create" => [AdminSlideController::class, "create"],
+                "/admin/home/slides/store" => [AdminSlideController::class, "store"],
+                
+                
+                
+                
+                
+                
+                
+                
+                // "/admin/slides/delete/{id}" => [AdminSlideController::class, "delete"],
+
 
 
 

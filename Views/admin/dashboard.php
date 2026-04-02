@@ -8,41 +8,6 @@ if(isset($_SESSION['user'])){
 }
 ?>
 
-
-    <style>
-        body {
-            background-color: #f4f6f9;
-        }
-
-        .sidebar {
-            height: 100vh;
-            background-color: #b71c1c;
-            color: white;
-        }
-
-        .sidebar a {
-            color: white;
-            text-decoration: none;
-            display: block;
-            padding: 15px;
-        }
-
-        .sidebar a:hover {
-            background-color: #8e0000;
-        }
-
-        .topbar {
-            background-color: white;
-            border-bottom: 1px solid #ddd;
-            padding: 10px;
-        }
-
-        .card-dashboard {
-            border-left: 5px solid #b71c1c;
-        }
-    </style>
-
-
 <div class="container-fluid">
     <div class="row">
 
@@ -50,7 +15,7 @@ if(isset($_SESSION['user'])){
         <div class="col-md-2 sidebar p-0">
             <h4 class="text-center py-3">Admin</h4>
             <a href="/admin/dashboard"><i class="fa fa-chart-line"></i> Dashboard</a>
-            <a href="#"><i class="fa fa-newspaper"></i>Home</a>
+            <a href="/admin/home/config"><i class="fa fa-newspaper"></i>Home</a>
             <a href="#"><i class="fa fa-calendar"></i> Eventos</a>
             <a href="#"><i class="fa fa-image"></i> Galeria</a>
             <a href="#"><i class="fa fa-users"></i> Usuários</a>

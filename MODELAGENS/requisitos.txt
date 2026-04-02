@@ -1,0 +1,43 @@
+Rodrigo, bom dia!
+
+Conforme avisado desde o início do ano, o contrato foi firmado com a cliente em 27/02/2026, com o boleto pago em 17/03/2026.
+
+Como não tive tempo anteriormente para criar a ficha, seguem agora as informações:
+
+O modelo de site será baseado na versão pronta. Foi encaminhado à cliente o link abaixo como referência de como as informações deverão constar:
+https://testes.consir.com.br/front_default/
+
+A cliente solicitou apenas:
+
+Inclusão das Tabelas de Salários
+
+Módulo de Emissão de Boletos pelo site (já disponível nessa versão)
+
+Sobre o logotipo, o departamento de suporte já possui o material. Pode utilizar a cópia disponível e seguir a identidade visual (cores do logotipo).
+
+O contato da cliente também já está no WhatsApp da Consir. Pode falar diretamente com a Maria José (Zezinha).
+
+Estrutura do site:
+
+🔹 Página Inicial
+• Destaques institucionais
+• Banners
+• Chamadas para conteúdo
+🔹 Sindicato
+• Quem Somos
+• História
+• Diretoria
+• Sede
+🔹 Serviços
+• Acordos
+• Convenções Coletivas / Tabelas de Salários
+🔹 Comunicação
+• Notícias
+• Informativos
+• Eventos
+🔹 Galerias
+• Fotos
+• Vídeos
+🔹 Links
+🔹 Módulo de Emissão de Boletos pelo Site
+🔹 Contato

@@ -7,12 +7,13 @@ namespace App\Models;
 use App\Core\Connection;
 use PDO;
 
-class Slide extends Connection
+class AdminSlide extends Connection
 {
     public function all(): array
     {
         $sql = "SELECT * FROM slides ORDER BY id DESC";
-        $stmt = $this->pdo->query($sql);
+        $stmt = $this->pdo->prepare($sql);
+        $stmt->execute();
         return $stmt->fetchAll(PDO::FETCH_ASSOC);
     }
 

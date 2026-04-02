@@ -14,8 +14,8 @@ if(isset($_SESSION['message'])) {
 }
 ?>
 
-<div class="container login-container d-flex justify-content-center mt-3">
-    <div class="col-12 col-md-5 col-lg-4">
+<div class="container login-container d-flex justify-content-center mt-5">
+    <div class="col-12 col-md-5 col-lg-4 mt-5">
 
          <?php if (isset($message)): ?>
                 <div class="alert alert-danger">

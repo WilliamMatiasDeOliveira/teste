@@ -26,48 +26,6 @@
   </div>
 </section>
 
-
-<!-- NAVBAR -->
-
-<!-- <nav class="navbar navbar-expand-lg navbar-custom">
-  <div class="container">
-
-    <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
-      ☰
-    </button>
-
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto">
-
-        <li class="nav-item">
-          <a class="nav-link" href="#">Home</a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="#">Link</a>
-        </li>
-
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
-            Serviços
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Item 1</a></li>
-            <li><a class="dropdown-item" href="#">Item 2</a></li>
-          </ul>
-        </li>
-
-      </ul>
-
-      <form class="d-flex mt-2 mt-lg-0">
-        <input class="form-control me-2" type="search" placeholder="Buscar">
-        <button class="btn btn-outline-light">Buscar</button>
-      </form>
-
-    </div>
-  </div>
-</nav> -->
-
 <nav class="navbar navbar-expand-lg navbar-custom">
   <div class="container">
 
@@ -94,7 +52,7 @@
           <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="#">Acordos e Convenções</a></li>
             <li><a class="dropdown-item" href="#">Convênios</a></li>
-            <li><a class="dropdown-item" href="#">Contribuição</a></li>
+            <li><a class="dropdown-item" href="#">Homologação</a></li>
           </ul>
         </li>
 

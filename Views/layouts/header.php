@@ -24,4 +24,5 @@
     <link rel="stylesheet" href="/public/assets/css/cards.css">
     <link rel="stylesheet" href="/public/assets/css/footer.css">
     <link rel="stylesheet" href="/public/assets/css/login.css">
+    <link rel="stylesheet" href="/public/assets/css/dashboard.css">
 <body>
