@@ -14,7 +14,7 @@ class Login extends Connection
         parent::__construct();
     }
 
-    public function login(string $email, string $password): bool
+    public function login(string $email, string $senha)
     {
         // busca tudo do ususario que tem o email digitado
         $sql = "SELECT * FROM users WHERE email = :email";
@@ -28,7 +28,7 @@ class Login extends Connection
             return false;
         }
 
-        if (password_verify($password, $user['password'])) {
+        if (password_verify($senha, $user['senha'])) {
             return $user;
         }
         return false;

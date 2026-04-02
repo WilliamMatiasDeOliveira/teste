@@ -2,26 +2,28 @@
 
 declare(strict_types=1);
 
-namespace App\Controllers;
+namespace App\Controllers\Login;
 
+use App\Controllers\Controller;
 use App\Models\Login;
 
 class LoginController extends Controller
 {
 
+    // POST
     public function login()
     {
         $old = $_POST;
         $error = [];
 
         $email = $this->cleanInput($_POST['email']);
-        $password = $_POST['password'];
+        $senha = $_POST['senha'];
 
         if (empty($email)) {
             $error['email'] = 'O campo email deve ser preenchido';
         }
 
-        if (empty($password)) {
+        if (empty($senha)) {
             $error['password'] = 'O campo password deve ser preenchido';
         }
 
@@ -33,9 +35,10 @@ class LoginController extends Controller
         }
 
         $user = new Login();
-        $res = $user->login($email, $password);
+        $res = $user->login($email, $senha);
 
         if ($res) {
+            $_SESSION['user'] = $res;
             header('Location: /admin/dashboard');
             exit;
         }

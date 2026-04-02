@@ -2,9 +2,9 @@
 
 namespace App\Core;
 
-use App\Controllers\AdminController;
-use App\Controllers\HomeController;
-use App\Controllers\LoginController;
+use App\Controllers\Admin\AdminController;
+use App\Controllers\Home\HomeController;
+use App\Controllers\Login\LoginController;
 use Home;
 
 class Router
@@ -20,8 +20,10 @@ class Router
 
 
                 // rota admin
-                "/sc-cont" => [AdminController::class, "login"],  
+                "/sc-cont" => [AdminController::class, "login"],
                 "/admin/dashboard" => [AdminController::class, "dashboard"],
+                "/admin/logout" => [AdminController::class, "logout"],
+              
 
 
 
@@ -89,10 +91,6 @@ class Router
                 $instance->$action(...array_values($params));
                 return;
             }
-
-
-
-            
-        }// fim foreach
-    }// fim metodo
+        } // fim foreach
+    } // fim metodo
 }// fim classe

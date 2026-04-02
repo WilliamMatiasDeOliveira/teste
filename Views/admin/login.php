@@ -14,7 +14,7 @@ if(isset($_SESSION['message'])) {
 }
 ?>
 
-<div class="container login-container d-flex justify-content-center mt-5">
+<div class="container login-container d-flex justify-content-center mt-3">
     <div class="col-12 col-md-5 col-lg-4">
 
          <?php if (isset($message)): ?>
@@ -58,7 +58,7 @@ if(isset($_SESSION['message'])) {
                             <span class="input-group-text">
                                 <i class="fa fa-lock"></i>
                             </span>
-                            <input type="password" name="password" value="<?= $old['password'] ?? '' ?>" class="form-control">
+                            <input type="password" name="senha" value="<?= $old['password'] ?? '' ?>" class="form-control">
                             <!-- Erro de campo vazio -->
                         </div>
                         <?php if (isset($error['password'])): ?>
