@@ -10,7 +10,8 @@ declare(strict_types=1);
 // ];
 return [
     "host" => "localhost",
-    "db" => "cms_sintricom",
+    // "db" => "cms_sintricom",
+    "db" => "sintricomjp_com_br_1",
     "user" => "root",
     "pass" => "",
     "charset" => "utf8mb4"

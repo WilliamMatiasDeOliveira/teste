@@ -90,7 +90,7 @@ class AdminSlideController extends Controller
         $imagem = null;
 
         if (!empty($_FILES['imagem']['name'])) {
-            $destino = dirname(__DIR__, 3) . "/public/img/slides/";
+            $destino = dirname(__DIR__, 3) . "/public/assets/uploads/slides/";
 
             if (!is_dir($destino)) {
                 mkdir($destino, 0777, true);
