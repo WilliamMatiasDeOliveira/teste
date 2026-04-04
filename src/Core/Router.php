@@ -28,24 +28,17 @@ class Router
                 "/admin/home/config" => [AdminSlideController::class, "showView"],
                 "/admin/home/slides/index" => [AdminSlideController::class, "index"],
                 "/admin/home/slides/create" => [AdminSlideController::class, "create"],
-                "/admin/home/slides/store" => [AdminSlideController::class, "store"],
-                
-                
-                
-                
-                
-                
+                "/admin/home/slides/edit/{id}" => [AdminSlideController::class, "edit"],
                 
                 
                 // "/admin/slides/delete/{id}" => [AdminSlideController::class, "delete"],
 
 
-
-
-
             ],
             "POST" => [
-                "/login" => [LoginController::class, 'login']
+                "/login" => [LoginController::class, 'login'],
+                "/admin/home/slides/store" => [AdminSlideController::class, "store"],
+                "/admin/home/slides/update" => [AdminSlideController::class, "update"],
             ]
         ];
     }

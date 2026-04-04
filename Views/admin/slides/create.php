@@ -8,21 +8,21 @@
                 </div>
 
                 <div class="card-body">
-                    <form action="/admin/slides/store" method="POST" enctype="multipart/form-data">
+                    <form action="/admin/home/slides/store" method="POST" enctype="multipart/form-data">
 
                         <!-- Título -->
                         <div class="mb-2">
-                            <input type="text" id="titulo" class="form-control" placeholder="Título">
+                            <input type="text"name="titulo" id="titulo" class="form-control" placeholder="Título">
                         </div>
 
                         <!-- Descrição -->
                         <div class="mb-2">
-                            <textarea id="descricao" class="form-control" placeholder="Descrição"></textarea>
+                            <textarea id="descricao"name="descricao" class="form-control" placeholder="Descrição"></textarea>
                         </div>
 
                         <!-- Imagem -->
                         <div class="mb-2">
-                            <input type="file" id="imagem" class="form-control" accept="image/*">
+                            <input type="file" id="imagem"name="imagem" class="form-control" accept="image/*">
                         </div>
 
                         <button type="button" class="btn btn-primary mb-3" onclick="addSlide()">

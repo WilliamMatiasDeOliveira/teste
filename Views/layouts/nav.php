@@ -4,12 +4,12 @@
     <div class="d-flex justify-content-between align-items-center containerHeader">
 
       <!-- Logo -->
-      <a href="#" class="d-flex align-items-center">
-        <img src="/public/assets/imgs/logo-header.png" alt="Logo" class="logo">
+      <a href="/" class="d-flex align-items-center">
+        <img src="/public/assets/imgs/logo-header.png" alt="Logo" class="logo"style="max-height: 80px;">
       </a>
 
       <!-- Nome -->
-      <div class="logo-nome text-muted">
+      <div class="logo-nome text-muted fs-5">
         Sindicato dos trabalhadores nas indústrias da Construção Civil Pesada
       </div>
 

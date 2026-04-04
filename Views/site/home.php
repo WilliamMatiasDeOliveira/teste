@@ -2,7 +2,7 @@
 <!-- CARROSSEL DE IMAGENS -->
 <div id="carouselExampleCaptions" class="carousel slide carousel-fade"
     data-bs-ride="carousel"
-    data-bs-interval="3000">
+    data-bs-interval="5000">
 
     <div class="carousel-inner">
 

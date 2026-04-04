@@ -1,5 +1,5 @@
 <?php
-if(isset($_SESSION['slides'])) {
+if (isset($_SESSION['slides'])) {
     $slides = $_SESSION['slides'];
     unset($_SESSION['slides']);
 }
@@ -46,27 +46,27 @@ if(isset($_SESSION['slides'])) {
 
                                 <td>
                                     <?php if (!empty($slide['imagem'])): ?>
-                                        <img src="/public/uploads/<?= htmlspecialchars($slide['imagem']) ?>" 
-                                             width="100" 
-                                             class="img-fluid rounded">
+                                        <img src="/public/assets/uploads/slides/<?= $slide['imagem'] ?>"
+                                            width="100"
+                                            class="img-fluid rounded">
                                     <?php else: ?>
                                         <span class="text-muted">Sem imagem</span>
                                     <?php endif; ?>
                                 </td>
 
-                                <td><?= htmlspecialchars($slide['data_criacao']) ?></td>
+                                <td><?= htmlspecialchars($slide['created_at']) ?></td>
 
                                 <td class="text-center">
-                                    <a href="/admin/slides/edit/<?= $slide['id'] ?>" 
-                                       class="btn btn-primary btn-sm">
+                                    <a href="/admin/home/slides/edit/<?= $slide['id'] ?>"
+                                        class="btn btn-primary btn-sm">
                                         Editar
                                     </a>
                                 </td>
 
                                 <td class="text-center">
-                                    <a href="/admin/slides/delete/<?= $slide['id'] ?>" 
-                                       class="btn btn-danger btn-sm"
-                                       onclick="return confirm('Tem certeza que deseja excluir?')">
+                                    <a href="/admin/slides/delete/<?= $slide['id'] ?>"
+                                        class="btn btn-danger btn-sm"
+                                        onclick="return confirm('Tem certeza que deseja excluir?')">
                                         Excluir
                                     </a>
                                 </td>

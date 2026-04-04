@@ -11,4 +11,6 @@ class HomeController extends Controller{
         $this->middlewareGuest();
         $this->createLayout("site/home", "Home");
     }
+
+    
 }
