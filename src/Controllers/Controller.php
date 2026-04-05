@@ -27,10 +27,28 @@ abstract class Controller
 
     public function middlewareAuth(): void
     {
+        if (session_status() === PHP_SESSION_NONE) {
+            session_start();
+        }
+
+        // tempo máximo de inatividade (30 min)
+        $timeout = 1800;
+
         if (!isset($_SESSION['user'])) {
             header("Location: /sc-cont");
             exit;
         }
+
+        if (isset($_SESSION['last_activity'])) {
+            if (time() - $_SESSION['last_activity'] > $timeout) {
+                session_unset();
+                session_destroy();
+                header("Location: /sc-cont");
+                exit;
+            }
+        }
+
+        $_SESSION['last_activity'] = time();
     }
 
     public function middlewareGuest(): void

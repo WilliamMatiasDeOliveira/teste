@@ -12,7 +12,7 @@ if (isset($_SESSION['slides'])) {
     <div class="row g-4">
 
         <!-- CARD 1 -->
-        <div class="col-12 col-md-6 col-lg-4">
+        <div class="col-12 col-md-6 col-lg-6">
             <a href="/admin/home/slides/index">
                 <div class="card h-100 shadow-sm card-hover">
                     <div class="card-header text-white">
@@ -29,7 +29,7 @@ if (isset($_SESSION['slides'])) {
         </div>
 
         <!-- CARD 2 -->
-        <div class="col-12 col-md-6 col-lg-4">
+        <div class="col-12 col-md-6 col-lg-6">
             <a href="/admin/home/slides/create">
                 <div class="card h-100 shadow-sm card-hover">
                     <div class="card-header text-white">
@@ -46,7 +46,7 @@ if (isset($_SESSION['slides'])) {
         </div>
 
         <!-- CARD 3 -->
-        <div class="col-12 col-md-6 col-lg-4">
+        <!-- <div class="col-12 col-md-6 col-lg-4">
             <a href="#">
                 <div class="card h-100 shadow-sm card-hover">
                     <div class="card-header text-white">
@@ -60,7 +60,7 @@ if (isset($_SESSION['slides'])) {
                     </div>
                 </div>
             </a>
-        </div>
+        </div> -->
 
     </div>
 </div>
@@ -88,3 +88,23 @@ if (isset($_SESSION['slides'])) {
         text-decoration: none;
     }
 </style>
+
+
+<script>
+    document.getElementById('inputImagem').addEventListener('change', function() {
+    const file = this.files[0];
+    const img = new Image();
+
+    img.onload = function() {
+        const larguraMinima = 1200;
+        const alturaMinima = 500;
+
+        if (this.width < larguraMinima || this.height < alturaMinima) {
+            alert(`A imagem é muito pequena! Use no mínimo ${larguraMinima}x${alturaMinima}px.`);
+            document.getElementById('inputImagem').value = ""; // Limpa o campo
+        }
+    };
+
+    img.src = URL.createObjectURL(file);
+});
+</script>

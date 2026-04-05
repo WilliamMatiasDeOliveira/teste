@@ -29,11 +29,7 @@ class Router
                 "/admin/home/slides/index" => [AdminSlideController::class, "index"],
                 "/admin/home/slides/create" => [AdminSlideController::class, "create"],
                 "/admin/home/slides/edit/{id}" => [AdminSlideController::class, "edit"],
-                
-                
-                // "/admin/slides/delete/{id}" => [AdminSlideController::class, "delete"],
-
-
+                "/admin/home/slides/delete/{id}" => [AdminSlideController::class, "delete"],
             ],
             "POST" => [
                 "/login" => [LoginController::class, 'login'],

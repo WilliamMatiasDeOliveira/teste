@@ -3,11 +3,26 @@ if (isset($_SESSION['slides'])) {
     $slides = $_SESSION['slides'];
     unset($_SESSION['slides']);
 }
+
+if(isset($_SESSION['error'])){
+    $error = $_SESSION['error'];
+    unset($_SESSION['error']);
+}
 ?>
 
 
 
+<?php if(isset($_SESSION['error'])): ?>
+    <div class="alert alert-danger text-center">
+        <?= $error ?>
+    </div>
+<?php endif; ?>
+
+
+
+
 <div class="container-fluid vh-100 d-flex flex-column">
+
 
     <h2 class="py-3 text-center">Gerenciar Slides</h2>
 
@@ -64,7 +79,7 @@ if (isset($_SESSION['slides'])) {
                                 </td>
 
                                 <td class="text-center">
-                                    <a href="/admin/slides/delete/<?= $slide['id'] ?>"
+                                    <a href="/admin/home/slides/delete/<?= $slide['id'] ?>"
                                         class="btn btn-danger btn-sm"
                                         onclick="return confirm('Tem certeza que deseja excluir?')">
                                         Excluir

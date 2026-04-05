@@ -2,9 +2,16 @@
     height: 500px;
 }
 
-.carousel-item img {
+/* .carousel-item img {
     height: 100%;
     object-fit: cover;
+} */
+
+.carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    object-position: center;
 }
 
 .carousel-caption {
@@ -13,4 +20,11 @@
     border-radius: 15px;
     color: #fff;
     text-shadow: 2px 2px 5px #000;
+}
+
+/* Para telas menores que 768px (celulares) */
+@media (max-width: 768px) {
+    .carousel-item {
+        height: 300px;
+    }
 }

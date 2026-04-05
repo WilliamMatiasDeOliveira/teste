@@ -31,6 +31,7 @@ class AdminController extends Controller
 
     public function dashboard()
     {
+        $this->middlewareAuth();
         $this->createLayoutAdmin('admin/dashboard', 'Dashboard');
     }
 }

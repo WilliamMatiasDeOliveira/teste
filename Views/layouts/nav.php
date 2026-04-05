@@ -36,6 +36,10 @@
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav mx-auto">
 
+        <li class="nav-item dropdown">
+          <a class="nav-link" aria-current="page" href="#">Home</a>
+        </li>
+
         <!-- Sobre Nós -->
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#">Sobre Nós</a>

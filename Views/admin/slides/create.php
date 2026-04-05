@@ -1,3 +1,18 @@
+<?php
+if (isset($_SESSION['max_slide'])) {
+    $max_slide = $_SESSION['max_slide'];
+    unset($_SESSION['max_slide']);
+}
+
+?>
+
+<!-- quando o usuario tentar cadastrar mais do que 5 imagem -->
+<?php if (isset($max_slide)): ?>
+    <div class="alert alert-danger text-center">
+        <?= $max_slide ?>
+    </div>
+<?php endif; ?>
+
 <div class="container py-5">
     <div class="row justify-content-center">
         <div class="col-12 col-lg-8">
@@ -12,17 +27,17 @@
 
                         <!-- Título -->
                         <div class="mb-2">
-                            <input type="text"name="titulo" id="titulo" class="form-control" placeholder="Título">
+                            <input type="text" name="titulo" id="titulo" class="form-control" placeholder="Título">
                         </div>
 
                         <!-- Descrição -->
                         <div class="mb-2">
-                            <textarea id="descricao"name="descricao" class="form-control" placeholder="Descrição"></textarea>
+                            <textarea id="descricao" name="descricao" class="form-control" placeholder="Descrição"></textarea>
                         </div>
 
                         <!-- Imagem -->
                         <div class="mb-2">
-                            <input type="file" id="imagem"name="imagem" class="form-control" accept="image/*">
+                            <input type="file" id="imagem" name="imagem" class="form-control" accept="image/*">
                         </div>
 
                         <button type="button" class="btn btn-primary mb-3" onclick="addSlide()">
@@ -153,32 +168,32 @@
     // }
 
     function updateHiddenInputs() {
-    const container = document.getElementById('hiddenInputs');
-    container.innerHTML = "";
+        const container = document.getElementById('hiddenInputs');
+        container.innerHTML = "";
 
-    slides.forEach((slide, index) => {
-        const fileInput = document.createElement("input");
-        fileInput.type = "file";
-        fileInput.name = `slides[${index}][imagem]`;
-        fileInput.style.display = "none"; // ✅ esconder
+        slides.forEach((slide, index) => {
+            const fileInput = document.createElement("input");
+            fileInput.type = "file";
+            fileInput.name = `slides[${index}][imagem]`;
+            fileInput.style.display = "none"; // ✅ esconder
 
-        const dt = new DataTransfer();
-        dt.items.add(slide.imagem);
-        fileInput.files = dt.files;
+            const dt = new DataTransfer();
+            dt.items.add(slide.imagem);
+            fileInput.files = dt.files;
 
-        const tituloInput = document.createElement("input");
-        tituloInput.type = "hidden";
-        tituloInput.name = `slides[${index}][titulo]`;
-        tituloInput.value = slide.titulo;
+            const tituloInput = document.createElement("input");
+            tituloInput.type = "hidden";
+            tituloInput.name = `slides[${index}][titulo]`;
+            tituloInput.value = slide.titulo;
 
-        const descInput = document.createElement("input");
-        descInput.type = "hidden";
-        descInput.name = `slides[${index}][descricao]`;
-        descInput.value = slide.descricao;
+            const descInput = document.createElement("input");
+            descInput.type = "hidden";
+            descInput.name = `slides[${index}][descricao]`;
+            descInput.value = slide.descricao;
 
-        container.appendChild(fileInput);
-        container.appendChild(tituloInput);
-        container.appendChild(descInput);
-    });
-}
+            container.appendChild(fileInput);
+            container.appendChild(tituloInput);
+            container.appendChild(descInput);
+        });
+    }
 </script>

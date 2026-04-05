@@ -54,15 +54,26 @@ class AdminSlide extends Connection
         }
     }
 
-
-
-
-
-
     public function delete(int $id): bool
     {
         $sql = "DELETE FROM slides WHERE id = :id";
         $stmt = $this->pdo->prepare($sql);
         return $stmt->execute([':id' => $id]);
+    }
+
+    public function contSlides()
+    {
+        // Busca apenas o número, muito mais rápido
+        $sql = "SELECT COUNT(*) FROM slides";
+        $stmt = $this->pdo->query($sql);
+        return (int) $stmt->fetchColumn();
+    }
+
+    public function find(int $id)
+    {
+        $sql = "SELECT * FROM slides WHERE id = :id";
+        $stmt = $this->pdo->prepare($sql);
+        $stmt->execute([':id' => $id]);
+        return $stmt->fetch(PDO::FETCH_ASSOC);
     }
 }
