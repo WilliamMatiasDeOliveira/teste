@@ -36,56 +36,56 @@
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav mx-auto">
 
-        <li class="nav-item dropdown">
-          <a class="nav-link" aria-current="page" href="#">Home</a>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="/">Home</a>
         </li>
 
         <!-- Sobre Nós -->
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#">Sobre Nós</a>
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Sobre Nós</a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">História</a></li>
-            <li><a class="dropdown-item" href="#">Diretoria</a></li>
-            <li><a class="dropdown-item" href="#">Sede</a></li>
+            <li><a class="dropdown-item" href="/historia">História</a></li>
+            <li><a class="dropdown-item" href="/diretoria">Diretoria</a></li>
+            <li><a class="dropdown-item" href="/sede">Sede</a></li>
           </ul>
         </li>
 
         <!-- Serviços -->
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#">Serviços</a>
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Serviços</a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Acordos e Convenções</a></li>
-            <li><a class="dropdown-item" href="#">Convênios</a></li>
-            <li><a class="dropdown-item" href="#">Homologação</a></li>
+            <li><a class="dropdown-item" href="/acordos">Acordos e Convenções</a></li>
+            <li><a class="dropdown-item" href="/convenios">Convênios</a></li>
+            <li><a class="dropdown-item" href="/homologacao">Homologação</a></li>
           </ul>
         </li>
 
         <!-- Comunicação -->
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#">Comunicação</a>
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Comunicação</a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Notícias</a></li>
-            <li><a class="dropdown-item" href="#">Informativo</a></li>
-            <li><a class="dropdown-item" href="#">Eventos</a></li>
+            <li><a class="dropdown-item" href="/noticias">Notícias</a></li>
+            <li><a class="dropdown-item" href="/informativo">Informativo</a></li>
+            <li><a class="dropdown-item" href="/eventos">Eventos</a></li>
           </ul>
         </li>
 
         <!-- Galeria -->
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#">Galeria</a>
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Galeria</a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Fotos</a></li>
-            <li><a class="dropdown-item" href="#">Vídeos</a></li>
+            <li><a class="dropdown-item" href="/fotos">Fotos</a></li>
+            <li><a class="dropdown-item" href="/videos">Vídeos</a></li>
           </ul>
         </li>
 
         <!-- Fale Conosco -->
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#">Fale Conosco</a>
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Fale Conosco</a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Associe-se</a></li>
-            <li><a class="dropdown-item" href="#">Contato</a></li>
-            <li><a class="dropdown-item" href="#">Denuncie</a></li>
+            <li><a class="dropdown-item" href="/associe">Associe-se</a></li>
+            <li><a class="dropdown-item" href="/contato">Contato</a></li>
+            <li><a class="dropdown-item" href="/denuncie">Denuncie</a></li>
           </ul>
         </li>
 

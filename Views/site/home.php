@@ -65,23 +65,30 @@ if (isset($_SESSION['slides'])) {
 <!-- SEÇÃO MANCHETE -->
 <section class="manchete-principal py-5 bg-light">
     <div class="container">
-        <div class="row align-items-center bg-white shadow-sm rounded-4 overflow-hidden g-0">
 
-            <div class="col-12 col-lg-7">
-                <div class="img-manchete-wrapper">
-                    <img src="public/assets/imgs/capa_inst.jpg" class="img-fluid w-100 h-100" alt="Manchete do Dia">
-                    <div class="tag-categoria">DESTAQUE</div>
-                </div>
+        <div class="titulo-noticias mb-4">
+            <h2>Manchete</h2>
+            <div class="linha"></div>
+        </div>
+
+        <div class="bg-white shadow rounded-4 overflow-hidden">
+
+            <div class="img-manchete-wrapper">
+                <img src="public/assets/imgs/capa2.jpg" alt="Manchete">
+                <div class="tag-categoria">DESTAQUE</div>
             </div>
 
-            <div class="col-12 col-lg-5 p-4 p-md-5">
-                <span class="text-muted d-block mb-2"><i class="fa-regular fa-calendar-days me-2"></i>04 de Abril, 2026</span>
-                <h2 class="fw-bold mb-3">Título da Grande Manchete do Sindicato aqui para chamar atenção</h2>
-                <p class="text-secondary mb-4">
-                    Este é um breve resumo da notícia mais importante. Aqui você explica em poucas palavras o que está acontecendo para incentivar o clique do associado...
+            <div class="p-4">
+                <span class="text-muted">04 de Abril, 2026</span>
+                <h2 class="fw-bold mt-2">
+                    Título da Grande Manchete do Sindicato
+                </h2>
+                <p class="text-secondary">
+                    Resumo da notícia principal para chamar atenção dos associados...
                 </p>
+
                 <a href="#" class="btn-manchete">
-                    Ler Notícia Completa <i class="fa-solid fa-arrow-right ms-2"></i>
+                    Ler Notícia Completa
                 </a>
             </div>
 
@@ -90,59 +97,64 @@ if (isset($_SESSION['slides'])) {
 </section>
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- SEÇÃO NOTICIAS -->
 <section class="noticias py-5">
     <div class="container">
 
         <div class="titulo-noticias mb-4">
-            <h2>Notícias</h2>
+            <h2>Últimas Notícias</h2>
             <div class="linha"></div>
         </div>
 
         <div class="row g-4">
 
-            <!-- CARD 1 -->
-            <div class="col-12 col-md-6">
+            <div class="col-12 col-md-4">
                 <div class="card-noticia">
-
-                    <span class="badge-noticia">NOTÍCIAS GERAIS</span>
-                    <span class="data-noticia">27/03/2026</span>
-
-                    <img src="public/assets/imgs/capa.png" alt="">
-
+                    <img src="public/assets/imgs/capa.png">
                     <div class="conteudo">
-                        <h5>Notícia nova</h5>
-                        <p>
-                            Qualquer texto de notícia Qualquer texto de notícia...
-                        </p>
+                        <span class="data">04/04/2026</span>
+                        <h5>Título da notícia</h5>
+                        <p>Resumo da notícia...</p>
                     </div>
-
                 </div>
             </div>
 
-            <!-- CARD 2 -->
-            <div class="col-12 col-md-6">
+            <div class="col-12 col-md-4">
                 <div class="card-noticia">
-
-                    <span class="badge-noticia">NOTÍCIAS GERAIS</span>
-                    <span class="data-noticia">26/03/2026</span>
-
-                    <img src="public/assets/imgs/capa2.jpg" alt="">
-
+                    <img src="public/assets/imgs/capa2.jpg">
                     <div class="conteudo">
-                        <h5>Notícia fora do slider</h5>
-                        <p>
-                            Informação sobre eventos recentes, importantes ou interessantes...
-                        </p>
+                        <span class="data">03/04/2026</span>
+                        <h5>Título da notícia</h5>
+                        <p>Resumo da notícia...</p>
                     </div>
-
                 </div>
             </div>
 
-        </div>
+            <div class="col-12 col-md-4">
+                <div class="card-noticia">
+                    <img src="public/assets/imgs/capa_inst.jpg">
+                    <div class="conteudo">
+                        <span class="data">02/04/2026</span>
+                        <h5>Título da notícia</h5>
+                        <p>Resumo da notícia...</p>
+                    </div>
+                </div>
+            </div>
 
-        <div class="text-start mt-4">
-            <a href="#" class="btn-ver-mais">Veja mais Notícias <i class="fa-solid fa-arrow-right"></i></a>
         </div>
 
     </div>
@@ -283,15 +295,17 @@ if (isset($_SESSION['slides'])) {
 
 <style>
     .carousel-item {
-        height: auto;
+        height: 600px;
         /* Remove os 500px */
     }
 
     .carousel-item img {
-        height: auto;
-        max-height: 600px;
+        /* height: auto;
+        max-height: 600px; */
         /* Define apenas um limite máximo */
-        object-fit: contain;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
     }
 
     /* Ajuste Geral da Legenda */
@@ -342,20 +356,21 @@ if (isset($_SESSION['slides'])) {
         }
 
         /* SEÇÃO MANCHETE */
-        .manchete-principal .img-manchete-wrapper {
-            position: relative;
+        .img-manchete-wrapper {
             height: 400px;
-            /* Altura fixa para o destaque no desktop */
+            position: relative;
+            overflow: hidden;
         }
 
-        .manchete-principal .img-manchete-wrapper img {
-            object-fit: cover;
-            transition: transform 0.5s ease;
+        .img-manchete-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: 0.5s;
         }
 
-        .manchete-principal .row:hover img {
+        .img-manchete-wrapper:hover img {
             transform: scale(1.05);
-            /* Efeito de zoom suave ao passar o mouse no card */
         }
 
         .tag-categoria {
@@ -364,38 +379,42 @@ if (isset($_SESSION['slides'])) {
             left: 20px;
             background: #c00;
             color: #fff;
-            padding: 5px 20px;
+            padding: 5px 15px;
             font-weight: bold;
             border-radius: 5px;
-            font-size: 0.8rem;
         }
 
-        .btn-manchete {
-            display: inline-block;
-            padding: 12px 30px;
-            background-color: #c00;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
+        .card-noticia {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
             transition: 0.3s;
         }
 
-        .btn-manchete:hover {
-            background-color: #900;
-            color: white;
-            box-shadow: 0 5px 15px rgba(204, 0, 0, 0.3);
+        .card-noticia:hover {
+            transform: translateY(-5px);
         }
 
-        /* Ajustes para Celular */
-        @media (max-width: 991px) {
-            .manchete-principal .img-manchete-wrapper {
-                height: 250px;
-            }
+        .card-noticia img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
 
-            .manchete-principal h2 {
-                font-size: 1.5rem;
-            }
+        .card-noticia .conteudo {
+            padding: 15px;
+        }
+
+        .titulo-noticias h2 {
+            font-weight: bold;
+        }
+
+        .linha {
+            width: 80px;
+            height: 4px;
+            background: #c00;
+            margin-top: 5px;
         }
 
 

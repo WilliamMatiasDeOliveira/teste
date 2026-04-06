@@ -18,7 +18,20 @@ class Router
             "GET" => [
                 // rota de entrada da aplicação
                 "/" => [HomeController::class, "index"],
-
+                "/historia" => [HomeController::class, "historia"],
+                "/diretoria" => [HomeController::class, "diretoria"],
+                "/sede" => [HomeController::class, "sede"],
+                "/acordos" => [HomeController::class, "acordos"],
+                "/convenios" => [HomeController::class, "convenios"],
+                "/homologacao" => [HomeController::class, "homologacao"],
+                "/noticias" => [HomeController::class, "noticias"],
+                "/informativo" => [HomeController::class, "informativo"],
+                "/eventos" => [HomeController::class, "eventos"],
+                "/fotos" => [HomeController::class, "fotos"],
+                "/videos" => [HomeController::class, "videos"],
+                "/associe" => [HomeController::class, "associe"],
+                "/contato" => [HomeController::class, "contato"],
+                "/denuncie" => [HomeController::class, "denuncie"],
 
                 // rota admin
                 "/sc-cont" => [AdminController::class, "login"],

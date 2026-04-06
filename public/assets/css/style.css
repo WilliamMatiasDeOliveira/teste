@@ -72,3 +72,44 @@ hr {
     top: 0;
     border-radius: 10px;
 }
+
+
+
+
+
+
+
+/* ============================================ */
+/* stilo */
+/* ============================================ */
+
+/* Estilo geral para inputs focados no tom de vermelho do site */
+.form-control:focus, .form-select:focus {
+    border-color: #c00;
+    box-shadow: 0 0 0 0.25rem rgba(204, 0, 0, 0.25);
+}
+
+/* Ajuste nos cards para garantir que fiquem iguais em altura */
+.card-noticia {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Breadcrumb personalizada */
+.breadcrumb-item a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Botões do site */
+.btn-danger {
+    background-color: #c00;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-danger:hover {
+    background-color: #900;
+    transform: scale(1.02);
+}
